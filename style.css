@@ -1,0 +1,80 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:url("images/background.jpg") no-repeat center center fixed;
+
+    background-size:cover;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* Lapisan gelap agar tulisan lebih jelas */
+.overlay{
+
+    width:100vw;
+    height:100vh;
+
+    background:rgba(0,0,0,.35);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.content{
+
+    text-align:center;
+
+    color:white;
+
+}
+
+#nama{
+
+    font-size:80px;
+
+    font-weight:bold;
+
+    letter-spacing:2px;
+
+    text-shadow:0 0 20px rgba(0,0,0,.8);
+
+}
+
+#bib{
+
+    margin-top:20px;
+
+    font-size:45px;
+
+    color:#FFD700;
+
+}
+
+#kategori{
+
+    margin-top:10px;
+
+    font-size:35px;
+
+}
